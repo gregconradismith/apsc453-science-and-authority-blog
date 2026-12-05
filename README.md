@@ -32,3 +32,7 @@ GitHub Pages serves the generated `gh-pages` branch. See [publishing instruction
 ## Calendar
 
 Only the [Spring 2026 calendar](https://gregconradismith.github.io/science-and-authority-blog/spring-2026-calendar/) is published. At Greg’s request on December 5, 2026, the Fall 2023, Fall 2024, and Fall 2025 calendars were removed from the content and search inventories. `content/calendar-policy.json` records unindexed redirects from those old bookmarks to the latest calendar. Older sources remain recoverable in Git history.
+
+## Announcements
+
+Only the current course-availability announcement is published: last taught Spring 2026, with no next offering before Spring 2028 at the earliest. `content/post-policy.json` records retired posts and archives and preserves the course-page inventory. The announcement index and sidebar listings are built from the active post. Historical post and archive sources remain recoverable in Git history.

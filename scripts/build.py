@@ -11,8 +11,11 @@ a=parser.parse_args()
 root=Path(__file__).resolve().parents[1]
 out=root/a.output
 out.mkdir(parents=True,exist_ok=True)
+# Do not leave deleted posts or archive copies in incremental output.
+for stale in out.rglob('*.html'):stale.unlink()
 manifest=json.loads((root/'content/manifest.json').read_text())
 calendar_policy=json.loads((root/'content/calendar-policy.json').read_text())
+post_policy=json.loads((root/'content/post-policy.json').read_text())
 legacy_aliases=json.loads((root/'content/legacy-link-aliases.json').read_text())
 shutil.copytree(root/'theme',out,dirs_exist_ok=True)
 def add_connections_navigation(route,soup):
@@ -63,6 +66,13 @@ def render(route,text):
         author.string='Greg Conradi Smith'
         credit.append(author)
         credit.append(' · William & Mary')
+    # Every sidebar lists only active announcements, never imported post snapshots.
+    for widget in soup.select('.widget_recent_entries'):
+        widget.clear()
+        heading=soup.new_tag('h2',attrs={'class':'widget-title'});heading.string='Announcements';widget.append(heading)
+        ul=soup.new_tag('ul');li=soup.new_tag('li')
+        link=soup.new_tag('a',href='@@BASE@@'+post_policy['active']['path'].lstrip('/'))
+        link.string=post_policy['active']['title'];li.append(link);ul.append(li);widget.append(ul)
     add_connections_navigation(route,soup)
     layers=route.strip('/').count('/')+1 if route.strip('/') else 0
     dest=out/route.strip('/')/'index.html'
@@ -72,6 +82,16 @@ def render(route,text):
 
 pages={route:{**entry,'html':(root/'content'/entry['source']).read_text()} for route,entry in manifest.items()}
 pages.update(render_connections(root,manifest))
+# Build announcement listings from the sole active post, replacing cached old excerpts.
+active=B(pages[post_policy['active']['path']]['html'],'lxml').select_one('#main article')
+for route in post_policy['listing_routes']:
+    soup=B(pages[route]['html'],'lxml');main=soup.select_one('#main');main.clear()
+    header=soup.new_tag('header',attrs={'class':'page-header'})
+    heading=soup.new_tag('h1',attrs={'class':'page-title'});heading.string=pages[route]['title'];header.append(heading);main.append(header)
+    card=B(str(active),'html.parser').article
+    title=card.select_one('.entry-title');label=title.get_text();title.clear()
+    link=soup.new_tag('a',href='@@BASE@@'+post_policy['active']['path'].lstrip('/'));link.string=label;title.append(link)
+    main.append(card);pages[route]['html']=str(soup)
 index=[]
 for route,entry in pages.items():
     b=render(route,entry['html'])

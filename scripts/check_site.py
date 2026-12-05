@@ -9,10 +9,17 @@ out=root/'dist'
 manifest=json.loads((root/'content/manifest.json').read_text())
 legacy_aliases=json.loads((root/'content/legacy-link-aliases.json').read_text())
 calendar_policy=json.loads((root/'content/calendar-policy.json').read_text())
+post_policy=json.loads((root/'content/post-policy.json').read_text())
 retired_calendar_routes={entry['path'] for entry in calendar_policy['retired']}
 connections=json.loads((root/'content/connections/index.json').read_text())
 assert all(route in manifest for route in ['/', '/syllabus/', '/spring-2026-calendar/', '/readings/'])
-assert len(manifest)>140 and (out/'search-index.json').exists()
+assert (out/'search-index.json').exists()
+assert {route for route,entry in manifest.items() if entry['type']=='post'}=={post_policy['active']['path']}, 'Publish only the course-availability announcement'
+assert all(route in manifest and manifest[route]['type']=='page' and manifest[route]['source']==source for route,source in post_policy['preserved_pages'].items()), 'Keep every existing course page'
+for entry in post_policy['retired_posts']+post_policy['retired_archives']:
+    assert entry['path'] not in manifest
+    assert not (root/'content'/entry['source']).exists(), 'Retired source remains'
+    assert not (out/entry['path'].strip('/')/'index.html').exists(), 'Retired output remains'
 search=json.loads((out/'search-index.json').read_text())
 search_routes=[entry['route'] for entry in search]
 assert len(search_routes)==len(set(search_routes)), 'Duplicate routes in search'
@@ -35,6 +42,8 @@ for f in out.rglob('*'):
         assert s.select_one('a[href]')['href']==expected
     if route not in retired_calendar_routes and len(menu_links)!=1:
         bad.append(f'{f.relative_to(out)} must have one Resources > Connections link')
+    for article in s.select('article.type-post'):
+        assert article.get('id')=='post-'+str(post_policy['active']['ID']), f'Historical post content remains on {f}'
     for link in s.select('a[href]'):
         url=urlsplit(link['href'])
         if 'roster' in url.path.lower():
