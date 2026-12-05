@@ -1,0 +1,17 @@
+{
+  "current": "/spring-2026-calendar/",
+  "retired": [
+    {
+      "path": "/calendar-2/",
+      "title": "Fall 2023 Calendar"
+    },
+    {
+      "path": "/fall-2024-calendar/",
+      "title": "Fall 2024 Calendar"
+    },
+    {
+      "path": "/fall-2025-calendar/",
+      "title": "Fall 2025 Calendar"
+    }
+  ]
+}

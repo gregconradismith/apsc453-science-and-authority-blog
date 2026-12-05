@@ -169,11 +169,6 @@
     "title": "Books",
     "type": "page"
   },
-  "/calendar-2/": {
-    "source": "calendar-2.html",
-    "title": "Fall 2023 Calendar",
-    "type": "page"
-  },
   "/cartesian-sequestration-and-other-ways-of-knowing-thinking-inside-and-outside-the-workshop/": {
     "source": "cartesian-sequestration-and-other-ways-of-knowing-thinking-inside-and-outside-the-workshop.html",
     "title": "The Humanities and the Plague",
@@ -294,19 +289,9 @@
     "title": "Fall 2024 Midterm Project Description",
     "type": "page"
   },
-  "/fall-2024-calendar/": {
-    "source": "fall-2024-calendar.html",
-    "title": "Fall 2024 Calendar",
-    "type": "page"
-  },
   "/fall-2024-final-project-description/": {
     "source": "fall-2024-final-project-description.html",
     "title": "Fall 2026 Final Project Description",
-    "type": "page"
-  },
-  "/fall-2025-calendar/": {
-    "source": "fall-2025-calendar.html",
-    "title": "Fall 2025 Calendar",
     "type": "page"
   },
   "/fall-2025-final-project-description/": {

@@ -28,3 +28,7 @@ GitHub Pages serves the generated `gh-pages` branch. See [publishing instruction
 ## Reviewed legacy links
 
 `content/legacy-link-aliases.json` records verified replacements applied during the build. Archived source URLs remain intact. Protected WordPress gates and external citations are retained for separate editorial review. The published footer links to the current academic website; obsolete WordPress subscription promotions are not used.
+
+## Calendar
+
+Only the [Spring 2026 calendar](https://gregconradismith.github.io/science-and-authority-blog/spring-2026-calendar/) is published. At Greg’s request on December 5, 2026, the Fall 2023, Fall 2024, and Fall 2025 calendars were removed from the content and search inventories. `content/calendar-policy.json` records unindexed redirects from those old bookmarks to the latest calendar. Older sources remain recoverable in Git history.

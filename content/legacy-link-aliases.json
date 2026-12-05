@@ -7,5 +7,11 @@
   "https://apsc450computationalneuroscience.wordpress.com/grading-scheme/": "https://gregconradismith.github.io/computational-neuroscience-blog/grading-scheme/",
   "https://apsc450computationalneuroscience.wordpress.com/readings/": "https://github.com/gregconradismith/computational-neuroscience-blog-private/blob/main/READINGS.md",
   "https://apsc450computationalneuroscience.wordpress.com/the-empty-brain/": "https://gregconradismith.github.io/computational-neuroscience-blog/the-empty-brain/",
-  "https://gregconradismith.wordpress.com": "https://gregconradismith.github.io/"
+  "https://gregconradismith.wordpress.com": "https://gregconradismith.github.io/",
+  "@@BASE@@calendar-2/": "@@BASE@@spring-2026-calendar/",
+  "https://scienceauthority.wordpress.com/calendar-2/": "@@BASE@@spring-2026-calendar/",
+  "@@BASE@@fall-2024-calendar/": "@@BASE@@spring-2026-calendar/",
+  "https://scienceauthority.wordpress.com/fall-2024-calendar/": "@@BASE@@spring-2026-calendar/",
+  "@@BASE@@fall-2025-calendar/": "@@BASE@@spring-2026-calendar/",
+  "https://scienceauthority.wordpress.com/fall-2025-calendar/": "@@BASE@@spring-2026-calendar/"
 }

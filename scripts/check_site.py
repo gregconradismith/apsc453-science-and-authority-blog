@@ -8,6 +8,8 @@ root=Path(__file__).resolve().parents[1]
 out=root/'dist'
 manifest=json.loads((root/'content/manifest.json').read_text())
 legacy_aliases=json.loads((root/'content/legacy-link-aliases.json').read_text())
+calendar_policy=json.loads((root/'content/calendar-policy.json').read_text())
+retired_calendar_routes={entry['path'] for entry in calendar_policy['retired']}
 connections=json.loads((root/'content/connections/index.json').read_text())
 assert all(route in manifest for route in ['/', '/syllabus/', '/spring-2026-calendar/', '/readings/'])
 assert len(manifest)>140 and (out/'search-index.json').exists()
@@ -15,6 +17,8 @@ search=json.loads((out/'search-index.json').read_text())
 search_routes=[entry['route'] for entry in search]
 assert len(search_routes)==len(set(search_routes)), 'Duplicate routes in search'
 assert 'connections/' in search_routes, 'Connections is missing from search'
+assert {route for route,entry in manifest.items() if 'calendar' in entry['title'].lower()}=={calendar_policy['current']}, 'Publish only the latest calendar'
+assert not any(route.lstrip('/') in search_routes for route in retired_calendar_routes), 'Retired calendars must not appear in search'
 bad=[]
 for f in out.rglob('*'):
     if not f.is_file():continue
@@ -22,10 +26,19 @@ for f in out.rglob('*'):
     if f.suffix!='.html':continue
     s=B(f.read_text(),'lxml')
     menu_links=s.select('#menu-item-2617 > ul.sub-menu > li > a[href$="connections/"]')
-    if len(menu_links)!=1:
+    route='/'+f.relative_to(out).parent.as_posix().strip('/')+'/'
+    if route in retired_calendar_routes:
+        expected='../'+calendar_policy['current'].lstrip('/')
+        refresh=s.select_one('meta[http-equiv=refresh]')
+        assert refresh and refresh.get('content')=='0; url='+expected, f'Incorrect redirect: {route}'
+        assert s.select_one('meta[name=robots][content=noindex]') and not s.select('table')
+        assert s.select_one('a[href]')['href']==expected
+    if route not in retired_calendar_routes and len(menu_links)!=1:
         bad.append(f'{f.relative_to(out)} must have one Resources > Connections link')
     for link in s.select('a[href]'):
         url=urlsplit(link['href'])
+        if 'roster' in url.path.lower():
+            bad.append(f'{f.relative_to(out)} links to a roster')
         if link['href'] in legacy_aliases:
             bad.append(f'{f.relative_to(out)} still links to a migrated course/profile URL')
         if url.hostname=='subscribe.wordpress.com' or (url.hostname=='wordpress.com' and 'footer_custom_svg' in url.query):
