@@ -7,6 +7,7 @@ import json,re
 root=Path(__file__).resolve().parents[1]
 out=root/'dist'
 manifest=json.loads((root/'content/manifest.json').read_text())
+legacy_aliases=json.loads((root/'content/legacy-link-aliases.json').read_text())
 connections=json.loads((root/'content/connections/index.json').read_text())
 assert all(route in manifest for route in ['/', '/syllabus/', '/spring-2026-calendar/', '/readings/'])
 assert len(manifest)>140 and (out/'search-index.json').exists()
@@ -23,8 +24,16 @@ for f in out.rglob('*'):
     menu_links=s.select('#menu-item-2617 > ul.sub-menu > li > a[href$="connections/"]')
     if len(menu_links)!=1:
         bad.append(f'{f.relative_to(out)} must have one Resources > Connections link')
+    for link in s.select('a[href]'):
+        url=urlsplit(link['href'])
+        if link['href'] in legacy_aliases:
+            bad.append(f'{f.relative_to(out)} still links to a migrated course/profile URL')
+        if url.hostname=='subscribe.wordpress.com' or (url.hostname=='wordpress.com' and 'footer_custom_svg' in url.query):
+            bad.append(f'{f.relative_to(out)} still has an obsolete WordPress interface link')
     if s.select('a[href^="https://scienceauthority.wordpress.com/readings"]'):
         bad.append(f'{f.relative_to(out)} still links to the WordPress readings gate')
+    if s.select_one('.wordpress-follow-button, .widget_blog_subscription, .wp-block-jetpack-subscriptions'):
+        bad.append(f'{f.relative_to(out)} has an obsolete subscription widget')
     if s.select_one('form[action*=postpass], .post-password-form, script:not([src]), #comments'):bad.append(str(f))
     if re.search(r'@@BASE@@|required code is|post_password|password-hint|spring-2020-roster', f.read_text(), re.I):bad.append(str(f))
     for n in s.select('[href],[src],[poster],form[action]'):

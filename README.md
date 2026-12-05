@@ -24,3 +24,7 @@ GitHub Pages serves the generated `gh-pages` branch. See [publishing instruction
 ## Connections
 
 [Resources → Connections](https://gregconradismith.github.io/science-and-authority-blog/connections/) collects new readings and other material, with a separate note explaining each item's argument and where it fits in the course. Add notes in `content/connections/` and register their metadata in `content/connections/index.json`; the builder updates the index, navigation, and search. See [CONNECTIONS.md](CONNECTIONS.md).
+
+## Reviewed legacy links
+
+`content/legacy-link-aliases.json` records verified replacements applied during the build. Archived source URLs remain intact. Protected WordPress gates and external citations are retained for separate editorial review. The published footer links to the current academic website; obsolete WordPress subscription promotions are not used.

@@ -12,6 +12,7 @@ root=Path(__file__).resolve().parents[1]
 out=root/a.output
 out.mkdir(parents=True,exist_ok=True)
 manifest=json.loads((root/'content/manifest.json').read_text())
+legacy_aliases=json.loads((root/'content/legacy-link-aliases.json').read_text())
 shutil.copytree(root/'theme',out,dirs_exist_ok=True)
 def add_connections_navigation(route,soup):
     resources=soup.select_one('#primary-menu a[href="@@BASE@@resources/"]')
@@ -47,6 +48,20 @@ def add_connections_navigation(route,soup):
 
 def render(route,text):
     soup=B(text,'lxml')
+    # Keep the archived snapshots intact; update only reviewed live destinations.
+    for link in soup.select('a[href]'):
+        if link['href'] in legacy_aliases:
+            link['href']=legacy_aliases[link['href']]
+    # A copied Follow widget cannot subscribe visitors to this static site.
+    for widget in soup.select('.widget_follow_button_widget, .widget_blog_subscription, .wp-block-jetpack-subscriptions'):
+        widget.decompose()
+    credit=soup.select_one('#colophon .site-info')
+    if credit is not None:
+        credit.clear()
+        author=soup.new_tag('a',href='https://gregconradismith.github.io/')
+        author.string='Greg Conradi Smith'
+        credit.append(author)
+        credit.append(' · William & Mary')
     add_connections_navigation(route,soup)
     layers=route.strip('/').count('/')+1 if route.strip('/') else 0
     dest=out/route.strip('/')/'index.html'
