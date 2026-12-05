@@ -499,6 +499,11 @@
     "title": "Read `Things Go Wrong’ and comment using Perusall",
     "type": "page"
   },
+  "/readings/": {
+    "source": "readings.html",
+    "title": "Readings",
+    "type": "page"
+  },
   "/realities-of-scientific-practice/": {
     "source": "realities-of-scientific-practice.html",
     "title": "Realities of Scientific Practice",

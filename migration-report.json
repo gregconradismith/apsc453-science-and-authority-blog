@@ -1,14 +1,15 @@
 {
-  "routes": 163,
+  "routes": 164,
   "protected_routes_left_at_wordpress": [
     "/instructor-notes-falsification-and-scientific-authority/",
     "/isaac-ariail-reed-on-what-is-authority/",
     "/lecture-notes-for-defining-terms-what-is-authority/",
     "/notes-introduction-to-science-and-authority/",
-    "/readings/",
     "/the-distinction-between-authority-and-power/"
   ],
   "archived_files_linked_privately": 41,
+  "readings_route": "/readings/",
+  "readings_access": "Public citations and DOI links; PDFs and audio in science-and-authority-blog-private, requiring existing GitHub repository access.",
   "external_course_file_links": [],
   "unmirrored_wordpress_paths": [
     "/2019-midterm-project-octopus/",
