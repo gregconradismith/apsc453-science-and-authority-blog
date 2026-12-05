@@ -20,3 +20,7 @@ python3 -m http.server 8765 --directory dist
 ```
 
 GitHub Pages serves the generated `gh-pages` branch. See [publishing instructions](PUBLISHING.md) and [migration notes](migration-report.json).
+
+## Connections
+
+[Resources → Connections](https://gregconradismith.github.io/science-and-authority-blog/connections/) collects new readings and other material, with a separate note explaining each item's argument and where it fits in the course. Add notes in `content/connections/` and register their metadata in `content/connections/index.json`; the builder updates the index, navigation, and search. See [CONNECTIONS.md](CONNECTIONS.md).

@@ -7,14 +7,22 @@ import json,re
 root=Path(__file__).resolve().parents[1]
 out=root/'dist'
 manifest=json.loads((root/'content/manifest.json').read_text())
+connections=json.loads((root/'content/connections/index.json').read_text())
 assert all(route in manifest for route in ['/', '/syllabus/', '/spring-2026-calendar/', '/readings/'])
 assert len(manifest)>140 and (out/'search-index.json').exists()
+search=json.loads((out/'search-index.json').read_text())
+search_routes=[entry['route'] for entry in search]
+assert len(search_routes)==len(set(search_routes)), 'Duplicate routes in search'
+assert 'connections/' in search_routes, 'Connections is missing from search'
 bad=[]
 for f in out.rglob('*'):
     if not f.is_file():continue
     if f.suffix.lower() in {'.xml','.pdf','.wav','.mp3','.docx','.xlsx','.zip'}:bad.append(f.name)
     if f.suffix!='.html':continue
     s=B(f.read_text(),'lxml')
+    menu_links=s.select('#menu-item-2617 > ul.sub-menu > li > a[href$="connections/"]')
+    if len(menu_links)!=1:
+        bad.append(f'{f.relative_to(out)} must have one Resources > Connections link')
     if s.select('a[href^="https://scienceauthority.wordpress.com/readings"]'):
         bad.append(f'{f.relative_to(out)} still links to the WordPress readings gate')
     if s.select_one('form[action*=postpass], .post-password-form, script:not([src]), #comments'):bad.append(str(f))
@@ -33,4 +41,15 @@ private_prefix='https://github.com/gregconradismith/science-and-authority-blog-p
 assert len(pdf_links)>=60, 'Readings bibliography is missing private PDF links'
 assert all(url.startswith(private_prefix) and url.endswith('.pdf') for url in pdf_links), 'Every reading PDF must stay in the private companion'
 assert readings.select_one('a[href$="readings/"][aria-current="page"]'), 'Readings menu must identify the current page'
+connections_page=B((out/'connections/index.html').read_text(),'lxml')
+assert connections_page.select_one('#menu-item-connections a[aria-current="page"]'), 'Connections menu must identify the current page'
+for entry in connections:
+    route=f'connections/{entry["slug"]}/'
+    assert route in search_routes, f'{route} is missing from search'
+    assert any(a['href'].endswith(route) for a in connections_page.select('#main a[href]')), f'{route} is missing from the Connections index'
+    note=B((out/route/'index.html').read_text(),'lxml')
+    assert any(a['href']==entry['source_url'] for a in note.select('#main a[href]')), f'{route} is missing its original source'
+    course_links=note.select('#course-fit a[href]')
+    assert course_links and all(not urlsplit(a['href']).scheme and not urlsplit(a['href']).netloc for a in course_links), f'{route} needs local course connections'
 print(f'Checked every rendered HTML route and local file reference; no protected files in output.')
+print(f'Checked Connections navigation, index, search, and course placement for {len(connections)} notes.')
