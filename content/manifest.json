@@ -1,0 +1,812 @@
+{
+  "/": {
+    "source": "index.html",
+    "title": "Introduction",
+    "type": "page"
+  },
+  "/2022-midterm-project/": {
+    "source": "2022-midterm-project.html",
+    "title": "Fall 2022 Midterm Project Description",
+    "type": "page"
+  },
+  "/2026/01/21/welcome-to-science-authority/": {
+    "source": "2026--01--21--welcome-to-science-authority.html",
+    "title": "Welcome to Science & Authority!",
+    "type": "post"
+  },
+  "/2026/01/28/transitioning-from-snow-days-to-our-second-class-meeting/": {
+    "source": "2026--01--28--transitioning-from-snow-days-to-our-second-class-meeting.html",
+    "title": "Transitioning from snow days to our second class meeting",
+    "type": "post"
+  },
+  "/2026/02/03/biology-seminar-that-may-be-of-interest/": {
+    "source": "2026--02--03--biology-seminar-that-may-be-of-interest.html",
+    "title": "Biology seminar that may be of interest",
+    "type": "post"
+  },
+  "/2026/02/17/the-grand-inquisitor-says-that-humans-crave-security-and-certainty-more-than-truth-and-freedom/": {
+    "source": "2026--02--17--the-grand-inquisitor-says-that-humans-crave-security-and-certainty-more-than-truth-and-freedom.html",
+    "title": "The Grand Inquisitor says that humans crave security and certainty more than truth and freedom",
+    "type": "post"
+  },
+  "/2026/02/24/9-dimensions-of-gold-standard-science-according-to-the-national-science-foundation/": {
+    "source": "2026--02--24--9-dimensions-of-gold-standard-science-according-to-the-national-science-foundation.html",
+    "title": "9 dimensions of Gold Standard Science according to the National Science Foundation",
+    "type": "post"
+  },
+  "/2026/03/03/thursday-defending-second-hand-smoke/": {
+    "source": "2026--03--03--thursday-defending-second-hand-smoke.html",
+    "title": "Thursday: Defending Second Hand Smoke",
+    "type": "post"
+  },
+  "/2026/03/05/think-about-this-debate-question-over-spring-break/": {
+    "source": "2026--03--05--think-about-this-debate-question-over-spring-break.html",
+    "title": "Think about this “debate” question over Spring Break",
+    "type": "post"
+  },
+  "/2026/03/16/assignment-for-tuesday-march-17/": {
+    "source": "2026--03--16--assignment-for-tuesday-march-17.html",
+    "title": "Assignment for Tuesday March 17",
+    "type": "post"
+  },
+  "/2026/03/18/assignment-for-thursday-march-19/": {
+    "source": "2026--03--18--assignment-for-thursday-march-19.html",
+    "title": "Assignment for Thursday, March 19",
+    "type": "post"
+  },
+  "/2026/03/23/midterm-projects-and-assignment-for-tuesday-march-24/": {
+    "source": "2026--03--23--midterm-projects-and-assignment-for-tuesday-march-24.html",
+    "title": "Midterm projects and assignment for Tuesday, March 24",
+    "type": "post"
+  },
+  "/2026/03/25/thursday-march-24-the-universal-solvent/": {
+    "source": "2026--03--25--thursday-march-24-the-universal-solvent.html",
+    "title": "Thursday, March 24 – The Universal Solvent",
+    "type": "post"
+  },
+  "/2026/03/26/for-her-own-good-two-centuries-of-the-experts-advice-to-women-by-barbara-ehrenreich-and-deirdre-english/": {
+    "source": "2026--03--26--for-her-own-good-two-centuries-of-the-experts-advice-to-women-by-barbara-ehrenreich-and-deirdre-english.html",
+    "title": "For Her Own Good: Two Centuries of the Experts Advice to Women by Barbara Ehrenreich and Deirdre English",
+    "type": "post"
+  },
+  "/2026/04/02/the-is-ought-problem-humes-law-and-pushback-from-eric-fromm/": {
+    "source": "2026--04--02--the-is-ought-problem-humes-law-and-pushback-from-eric-fromm.html",
+    "title": "The is/ought problem, Hume’s Law, and pushback from Eric Fromm",
+    "type": "post"
+  },
+  "/2026/04/04/what-is-scientism/": {
+    "source": "2026--04--04--what-is-scientism.html",
+    "title": "What is “Scientism”?",
+    "type": "post"
+  },
+  "/2026/04/07/assignment-for-class-on-thursday/": {
+    "source": "2026--04--07--assignment-for-class-on-thursday.html",
+    "title": "Assignment for class on Thursday",
+    "type": "post"
+  },
+  "/2026/04/09/the-rush-and-pressure-of-modern-life-in-1968/": {
+    "source": "2026--04--09--the-rush-and-pressure-of-modern-life-in-1968.html",
+    "title": "The rush and pressure of modern life … in 1968",
+    "type": "post"
+  },
+  "/2026/04/12/assignment-email-me-a-description-of-your-final-project/": {
+    "source": "2026--04--12--assignment-email-me-a-description-of-your-final-project.html",
+    "title": "Assignment: Email me a description of your final project",
+    "type": "post"
+  },
+  "/2026/04/14/orwell-vs-huxley-according-to-neil-postman/": {
+    "source": "2026--04--14--orwell-vs-huxley-according-to-neil-postman.html",
+    "title": "Orwell vs. Huxley according to Neil Postman",
+    "type": "post"
+  },
+  "/2026/04/21/a-poem-relevant-to-choice-and-careers/": {
+    "source": "2026--04--21--a-poem-relevant-to-choice-and-careers.html",
+    "title": "A poem relevant to choice and careers",
+    "type": "post"
+  },
+  "/2026/04/27/final-projects/": {
+    "source": "2026--04--27--final-projects.html",
+    "title": "Final Projects…",
+    "type": "post"
+  },
+  "/a-film-to-start-our-conversation-about-authority/": {
+    "source": "a-film-to-start-our-conversation-about-authority.html",
+    "title": "A film about a film about a psychology experiment about authority",
+    "type": "page"
+  },
+  "/ada-accommadation/": {
+    "source": "ada-accommadation.html",
+    "title": "ADA Accommodation",
+    "type": "page"
+  },
+  "/ambivalence-towards-authority-richard-sennett/": {
+    "source": "ambivalence-towards-authority-richard-sennett.html",
+    "title": "Ambivalence Towards Authority – Richard Sennett",
+    "type": "page"
+  },
+  "/ambivalence-towards-authority/": {
+    "source": "ambivalence-towards-authority.html",
+    "title": "Ambivalence Towards Authority",
+    "type": "page"
+  },
+  "/an-enemy-of-the-people/": {
+    "source": "an-enemy-of-the-people.html",
+    "title": "An Enemy of The People",
+    "type": "page"
+  },
+  "/announcements/": {
+    "source": "announcements.html",
+    "title": "Announcements",
+    "type": "page"
+  },
+  "/are-science-deniers-denying-science/": {
+    "source": "are-science-deniers-denying-science.html",
+    "title": "Are Science Deniers Denying Science?",
+    "type": "page"
+  },
+  "/art-music-poetry/": {
+    "source": "art-music-poetry.html",
+    "title": "All Art is Propaganda",
+    "type": "page"
+  },
+  "/author/wmgreg/": {
+    "source": "author--wmgreg.html",
+    "title": "Author: Greg@WM",
+    "type": "archive"
+  },
+  "/author/wmgreg/page/2/": {
+    "source": "author--wmgreg--page--2.html",
+    "title": "Author: Greg@WM",
+    "type": "archive"
+  },
+  "/book-review/": {
+    "source": "book-review.html",
+    "title": "Books",
+    "type": "page"
+  },
+  "/books-on-computational-neuroscience/": {
+    "source": "books-on-computational-neuroscience.html",
+    "title": "Books",
+    "type": "page"
+  },
+  "/calendar-2/": {
+    "source": "calendar-2.html",
+    "title": "Fall 2023 Calendar",
+    "type": "page"
+  },
+  "/cartesian-sequestration-and-other-ways-of-knowing-thinking-inside-and-outside-the-workshop/": {
+    "source": "cartesian-sequestration-and-other-ways-of-knowing-thinking-inside-and-outside-the-workshop.html",
+    "title": "The Humanities and the Plague",
+    "type": "page"
+  },
+  "/category/announcement/": {
+    "source": "category--announcement.html",
+    "title": "Announcement",
+    "type": "archive"
+  },
+  "/category/announcement/page/2/": {
+    "source": "category--announcement--page--2.html",
+    "title": "Announcement",
+    "type": "archive"
+  },
+  "/choice-is-not-freedom/": {
+    "source": "choice-is-not-freedom.html",
+    "title": "Choice is not Freedom",
+    "type": "page"
+  },
+  "/climate-science-and-the-cold-war/": {
+    "source": "climate-science-and-the-cold-war.html",
+    "title": "Climate Science and the Cold War",
+    "type": "page"
+  },
+  "/clinging-to-views-and-opinions/": {
+    "source": "clinging-to-views-and-opinions.html",
+    "title": "Clinging to Views and Opinions",
+    "type": "page"
+  },
+  "/comment-on-we-the-people-using-perusall/": {
+    "source": "comment-on-we-the-people-using-perusall.html",
+    "title": "Comment on `We the People’ using Perusall",
+    "type": "page"
+  },
+  "/content/": {
+    "source": "content.html",
+    "title": "Content",
+    "type": "page"
+  },
+  "/contested-paradigms/": {
+    "source": "contested-paradigms.html",
+    "title": "Contested paradigms",
+    "type": "page"
+  },
+  "/courses/": {
+    "source": "courses.html",
+    "title": "Courses",
+    "type": "page"
+  },
+  "/critiques-of-science/": {
+    "source": "critiques-of-science.html",
+    "title": "Critiques of Science",
+    "type": "page"
+  },
+  "/data-ism/": {
+    "source": "data-ism.html",
+    "title": "Data-ism: The Ideology of Big Data",
+    "type": "page"
+  },
+  "/defending-secondhand-smoke-backup/": {
+    "source": "defending-secondhand-smoke-backup.html",
+    "title": "Defending Secondhand Smoke (Backup)",
+    "type": "page"
+  },
+  "/defending-secondhand-smoke/": {
+    "source": "defending-secondhand-smoke.html",
+    "title": "Defending Secondhand Smoke",
+    "type": "page"
+  },
+  "/denial/": {
+    "source": "denial.html",
+    "title": "Scientism & Denials",
+    "type": "page"
+  },
+  "/diagnosis-mercury-money-politics-and-poison/": {
+    "source": "diagnosis-mercury-money-politics-and-poison.html",
+    "title": "Diagnosis Mercury: Money, Politics, and Poison",
+    "type": "page"
+  },
+  "/dialogical-take-home-messages/": {
+    "source": "dialogical-take-home-messages.html",
+    "title": "Dialogical take home messages",
+    "type": "page"
+  },
+  "/disinformation-and-science-denial/": {
+    "source": "disinformation-and-science-denial.html",
+    "title": "Disinformation and Science Denial",
+    "type": "page"
+  },
+  "/donuts/": {
+    "source": "donuts.html",
+    "title": "Donuts and Adieu",
+    "type": "page"
+  },
+  "/episodes/": {
+    "source": "episodes.html",
+    "title": "Episodes",
+    "type": "page"
+  },
+  "/evidence-not-authority/": {
+    "source": "evidence-not-authority.html",
+    "title": "The Universal Solvent",
+    "type": "page"
+  },
+  "/expertise-and-dissembling/": {
+    "source": "expertise-and-dissembling.html",
+    "title": "Expertise and Dissembling",
+    "type": "page"
+  },
+  "/fall-2022-final-project-statement/": {
+    "source": "fall-2022-final-project-statement.html",
+    "title": "Fall 2022 Final Project Description",
+    "type": "page"
+  },
+  "/fall-2023-midterm-project-description/": {
+    "source": "fall-2023-midterm-project-description.html",
+    "title": "Fall 2024 Midterm Project Description",
+    "type": "page"
+  },
+  "/fall-2024-calendar/": {
+    "source": "fall-2024-calendar.html",
+    "title": "Fall 2024 Calendar",
+    "type": "page"
+  },
+  "/fall-2024-final-project-description/": {
+    "source": "fall-2024-final-project-description.html",
+    "title": "Fall 2026 Final Project Description",
+    "type": "page"
+  },
+  "/fall-2025-calendar/": {
+    "source": "fall-2025-calendar.html",
+    "title": "Fall 2025 Calendar",
+    "type": "page"
+  },
+  "/fall-2025-final-project-description/": {
+    "source": "fall-2025-final-project-description.html",
+    "title": "Fall 2025 Final Project Description",
+    "type": "page"
+  },
+  "/falsification/": {
+    "source": "falsification.html",
+    "title": "Falsification and Scientific Authority",
+    "type": "page"
+  },
+  "/fiddler-on-the-roofs-topol-stars-in/": {
+    "source": "fiddler-on-the-roofs-topol-stars-in.html",
+    "title": "A knight challenges Death to a game of chess",
+    "type": "page"
+  },
+  "/flyer/": {
+    "source": "flyer.html",
+    "title": "Flyer",
+    "type": "page"
+  },
+  "/foundations/": {
+    "source": "foundations.html",
+    "title": "Foundations",
+    "type": "page"
+  },
+  "/galileo/": {
+    "source": "galileo.html",
+    "title": "Fiddler on the Roof’s Topol stars in …",
+    "type": "page"
+  },
+  "/grading-scheme-2/": {
+    "source": "grading-scheme-2.html",
+    "title": "Grading Scheme",
+    "type": "page"
+  },
+  "/grading-scheme/": {
+    "source": "grading-scheme.html",
+    "title": "Grading scheme",
+    "type": "page"
+  },
+  "/how-to-think/": {
+    "source": "how-to-think.html",
+    "title": "How to Think",
+    "type": "page"
+  },
+  "/learning-how-to-think-about-science/": {
+    "source": "learning-how-to-think-about-science.html",
+    "title": "Hoping to learn how to think, I was taught how to think",
+    "type": "page"
+  },
+  "/links-2/": {
+    "source": "links-2.html",
+    "title": "Links",
+    "type": "page"
+  },
+  "/links/": {
+    "source": "links.html",
+    "title": "Links",
+    "type": "page"
+  },
+  "/lookin-up-the-truth-the-galileo-affair-part-ii/": {
+    "source": "lookin-up-the-truth-the-galileo-affair-part-ii.html",
+    "title": "Instructor Notes – Lookin’ up the truth (The Galileo Affair)",
+    "type": "page"
+  },
+  "/looking-up-the-truth/": {
+    "source": "looking-up-the-truth.html",
+    "title": "Lookin’ up the truth (The Galileo Affair)",
+    "type": "page"
+  },
+  "/manufactured-uncertainty-and-product-defense/": {
+    "source": "manufactured-uncertainty-and-product-defense.html",
+    "title": "Manufactured uncertainty and product defense",
+    "type": "page"
+  },
+  "/merchants-of-doubt-2/": {
+    "source": "merchants-of-doubt-2.html",
+    "title": "Merchants of Doubt",
+    "type": "page"
+  },
+  "/merchants-of-doubt/": {
+    "source": "merchants-of-doubt.html",
+    "title": "Merchants of Doubt",
+    "type": "page"
+  },
+  "/methodology-in-the-human-sciences/": {
+    "source": "methodology-in-the-human-sciences.html",
+    "title": "Methodology in the human sciences",
+    "type": "page"
+  },
+  "/mind-as-machine/": {
+    "source": "mind-as-machine.html",
+    "title": "The Problem of Science",
+    "type": "page"
+  },
+  "/modernity-and-authority-in-max-weber/": {
+    "source": "modernity-and-authority-in-max-weber.html",
+    "title": "Modernity and Authority in Max Weber",
+    "type": "page"
+  },
+  "/movies/": {
+    "source": "movies.html",
+    "title": "Movies",
+    "type": "page"
+  },
+  "/other-philosophers-of-science/": {
+    "source": "other-philosophers-of-science.html",
+    "title": "Other philosophers of science",
+    "type": "page"
+  },
+  "/panic-virus/": {
+    "source": "panic-virus.html",
+    "title": "Panic Virus",
+    "type": "page"
+  },
+  "/perusall/": {
+    "source": "perusall.html",
+    "title": "Perusall",
+    "type": "page"
+  },
+  "/post-truth-is-pre-fascism/": {
+    "source": "post-truth-is-pre-fascism.html",
+    "title": "Post-Truth is Pre-Fascism",
+    "type": "page"
+  },
+  "/postmodernism-and-the-science-wars-of-the-1990s/": {
+    "source": "postmodernism-and-the-science-wars-of-the-1990s.html",
+    "title": "Postmodernism and the “Science Wars” of the 1990s",
+    "type": "page"
+  },
+  "/professional-authority/": {
+    "source": "professional-authority.html",
+    "title": "Professional Authority",
+    "type": "page"
+  },
+  "/projects-3/": {
+    "source": "projects-3.html",
+    "title": "Projects",
+    "type": "page"
+  },
+  "/projects/": {
+    "source": "projects.html",
+    "title": "Projects",
+    "type": "page"
+  },
+  "/propaganda-the-science-of-manipulation/": {
+    "source": "propaganda-the-science-of-manipulation.html",
+    "title": "Propaganda: The Science of Manipulation",
+    "type": "page"
+  },
+  "/questions/": {
+    "source": "questions.html",
+    "title": "Questions",
+    "type": "page"
+  },
+  "/racial-and-gendered-science-part-2/": {
+    "source": "racial-and-gendered-science-part-2.html",
+    "title": "Gendered Science: Feminist Epistemology and Women in Neuroscience",
+    "type": "page"
+  },
+  "/racial-and-gendered-science/": {
+    "source": "racial-and-gendered-science.html",
+    "title": "Racial Science: Human Genetic Diversity and “Genohype”",
+    "type": "page"
+  },
+  "/read-conclusion-and-trustworthy-untrustworthy-or-irrelevant-and-comment-using-perusall/": {
+    "source": "read-conclusion-and-trustworthy-untrustworthy-or-irrelevant-and-comment-using-perusall.html",
+    "title": "Read `Conclusion’ and `Trustworthy, Untrustworthy, or Irrelevant’ and comment using Perusall",
+    "type": "page"
+  },
+  "/read-political-science-and-comment-using-perusall/": {
+    "source": "read-political-science-and-comment-using-perusall.html",
+    "title": "Read `Political Science’ and comment using Perusall",
+    "type": "page"
+  },
+  "/read-the-research-enterprise-and-comment-using-perusall/": {
+    "source": "read-the-research-enterprise-and-comment-using-perusall.html",
+    "title": "Read `The Research Enterprise’ and comment using Perusall",
+    "type": "page"
+  },
+  "/read-the-universal-solvent-and-comment-using-perusall/": {
+    "source": "read-the-universal-solvent-and-comment-using-perusall.html",
+    "title": "Read `The Universal Solvent’ and comment using Perusall",
+    "type": "page"
+  },
+  "/read-things-go-wrong-and-comment-using-perusall/": {
+    "source": "read-things-go-wrong-and-comment-using-perusall.html",
+    "title": "Read `Things Go Wrong’ and comment using Perusall",
+    "type": "page"
+  },
+  "/realities-of-scientific-practice/": {
+    "source": "realities-of-scientific-practice.html",
+    "title": "Realities of Scientific Practice",
+    "type": "page"
+  },
+  "/resources/": {
+    "source": "resources.html",
+    "title": "Resources",
+    "type": "page"
+  },
+  "/science-gone-wrong-racism-and-eugenics/": {
+    "source": "science-gone-wrong-racism-and-eugenics.html",
+    "title": "Science Gone Wrong: Racism and Eugenics",
+    "type": "page"
+  },
+  "/science-of-exploitation/": {
+    "source": "science-of-exploitation.html",
+    "title": "The Science of Exploitation",
+    "type": "page"
+  },
+  "/science-pedagogy/": {
+    "source": "science-pedagogy.html",
+    "title": "Science & Pedagogy",
+    "type": "page"
+  },
+  "/science-policy-and-the-value-free-ideal/": {
+    "source": "science-policy-and-the-value-free-ideal.html",
+    "title": "Science, Policy and the Value-Free Ideal",
+    "type": "page"
+  },
+  "/science-vocation-meaning/": {
+    "source": "science-vocation-meaning.html",
+    "title": "Science, Vocation & Meaning",
+    "type": "page"
+  },
+  "/scientism-2/": {
+    "source": "scientism-2.html",
+    "title": "Science as Ideology",
+    "type": "page"
+  },
+  "/scientism/": {
+    "source": "scientism.html",
+    "title": "Scientism",
+    "type": "page"
+  },
+  "/scraps-2/": {
+    "source": "scraps-2.html",
+    "title": "Scraps",
+    "type": "page"
+  },
+  "/scraps/": {
+    "source": "scraps.html",
+    "title": "Scraps",
+    "type": "page"
+  },
+  "/secularization-and-decllining-religious-authority/": {
+    "source": "secularization-and-decllining-religious-authority.html",
+    "title": "Secularization and Decllining religious authority",
+    "type": "page"
+  },
+  "/selling-sickness-2/": {
+    "source": "selling-sickness-2.html",
+    "title": "Selling Sickness",
+    "type": "page"
+  },
+  "/selling-sickness-3/": {
+    "source": "selling-sickness-3.html",
+    "title": "Selling Sickness",
+    "type": "page"
+  },
+  "/selling-sickness/": {
+    "source": "selling-sickness.html",
+    "title": "Selling Sickness",
+    "type": "page"
+  },
+  "/small-pox-inoculation-vaccination-eradication/": {
+    "source": "small-pox-inoculation-vaccination-eradication.html",
+    "title": "Smallpox: Inoculation, Vaccination, Eradication",
+    "type": "page"
+  },
+  "/social-media-and-political-polarization/": {
+    "source": "social-media-and-political-polarization.html",
+    "title": "Social Media and Political Polarization",
+    "type": "page"
+  },
+  "/spring-2026-calendar/": {
+    "source": "spring-2026-calendar.html",
+    "title": "Spring 2026 Calendar",
+    "type": "page"
+  },
+  "/surveillance-capitalism/": {
+    "source": "surveillance-capitalism.html",
+    "title": "Surveillance Capitalism",
+    "type": "page"
+  },
+  "/syllabus-test/": {
+    "source": "syllabus-test.html",
+    "title": "Syllabus Test",
+    "type": "page"
+  },
+  "/syllabus/": {
+    "source": "syllabus.html",
+    "title": "Syllabus",
+    "type": "page"
+  },
+  "/tag/books/": {
+    "source": "tag--books.html",
+    "title": "books",
+    "type": "archive"
+  },
+  "/tag/health/": {
+    "source": "tag--health.html",
+    "title": "health",
+    "type": "archive"
+  },
+  "/tag/history/": {
+    "source": "tag--history.html",
+    "title": "history",
+    "type": "archive"
+  },
+  "/tag/mental-health/": {
+    "source": "tag--mental-health.html",
+    "title": "mental-health",
+    "type": "archive"
+  },
+  "/tag/philosophy/": {
+    "source": "tag--philosophy.html",
+    "title": "philosophy",
+    "type": "archive"
+  },
+  "/tag/religion/": {
+    "source": "tag--religion.html",
+    "title": "religion",
+    "type": "archive"
+  },
+  "/tag/wellness/": {
+    "source": "tag--wellness.html",
+    "title": "wellness",
+    "type": "archive"
+  },
+  "/tag/womens-health/": {
+    "source": "tag--womens-health.html",
+    "title": "womens-health",
+    "type": "archive"
+  },
+  "/tag/writing/": {
+    "source": "tag--writing.html",
+    "title": "writing",
+    "type": "archive"
+  },
+  "/technique/": {
+    "source": "technique.html",
+    "title": "Technique",
+    "type": "page"
+  },
+  "/that-old-lie-the-the-majority-is-always-right/": {
+    "source": "that-old-lie-the-the-majority-is-always-right.html",
+    "title": "That old lie the the majority is always right",
+    "type": "page"
+  },
+  "/the-appearance-of-science/": {
+    "source": "the-appearance-of-science.html",
+    "title": "The Appearance of Science",
+    "type": "page"
+  },
+  "/the-burnout-society/": {
+    "source": "the-burnout-society.html",
+    "title": "The Burnout Society",
+    "type": "page"
+  },
+  "/the-corporation/": {
+    "source": "the-corporation.html",
+    "title": "The Corporation",
+    "type": "page"
+  },
+  "/the-dark-money-funded-science-denial-industry/": {
+    "source": "the-dark-money-funded-science-denial-industry.html",
+    "title": "The Dark Money-Funded Science Denial Industry",
+    "type": "page"
+  },
+  "/the-diagnostic-statistical-manual/": {
+    "source": "the-diagnostic-statistical-manual.html",
+    "title": "Selling and Diagnosing Sickness",
+    "type": "page"
+  },
+  "/the-institutionalization-of-uncertainty/": {
+    "source": "the-institutionalization-of-uncertainty.html",
+    "title": "The Institutionalization of Uncertainty",
+    "type": "page"
+  },
+  "/the-intelligent-design-movement/": {
+    "source": "the-intelligent-design-movement.html",
+    "title": "The Intelligent Design Movement",
+    "type": "page"
+  },
+  "/the-new-atlantis/": {
+    "source": "the-new-atlantis.html",
+    "title": "Francis Bacon’s New Atlantis",
+    "type": "page"
+  },
+  "/the-panic-virus-antivaccination-movements/": {
+    "source": "the-panic-virus-antivaccination-movements.html",
+    "title": "Antivaccination movements",
+    "type": "page"
+  },
+  "/the-panic-virus/": {
+    "source": "the-panic-virus.html",
+    "title": "Vaccination Policy and the Panic Virus",
+    "type": "page"
+  },
+  "/the-polio-vaccine-from-medical-miracle-to-public-health-catastrophe/": {
+    "source": "the-polio-vaccine-from-medical-miracle-to-public-health-catastrophe.html",
+    "title": "The Polio Vaccine: From Medical Miracle to Public Health Catastrophe",
+    "type": "page"
+  },
+  "/the-two-books/": {
+    "source": "the-two-books.html",
+    "title": "Two Books : Two Academic Cultures",
+    "type": "page"
+  },
+  "/themes-2/": {
+    "source": "themes-2.html",
+    "title": "Themes",
+    "type": "page"
+  },
+  "/themes/": {
+    "source": "themes.html",
+    "title": "Themes",
+    "type": "page"
+  },
+  "/this-dilemma-has-no-technical-solution/": {
+    "source": "this-dilemma-has-no-technical-solution.html",
+    "title": "This Dilemma Has No Technical Solution",
+    "type": "page"
+  },
+  "/two-books-one-world/": {
+    "source": "two-books-one-world.html",
+    "title": "Two Books : One World?",
+    "type": "page"
+  },
+  "/we-built-reality/": {
+    "source": "we-built-reality.html",
+    "title": "We Built Reality",
+    "type": "page"
+  },
+  "/what-claims-have-scientific-authority/": {
+    "source": "what-claims-have-scientific-authority.html",
+    "title": "What  claims have scientific authority?",
+    "type": "page"
+  },
+  "/what-delimits-science-from-pseudoscience/": {
+    "source": "what-delimits-science-from-pseudoscience.html",
+    "title": "What delimits science from pseudoscience?",
+    "type": "page"
+  },
+  "/what-is-authority-2/": {
+    "source": "what-is-authority-2.html",
+    "title": "The distinction between power and authority",
+    "type": "page"
+  },
+  "/what-is-authority/": {
+    "source": "what-is-authority.html",
+    "title": "Defining terms … What is Science? What is Authority?",
+    "type": "page"
+  },
+  "/what-is-science-redux/": {
+    "source": "what-is-science-redux.html",
+    "title": "What is Science? (redux)",
+    "type": "page"
+  },
+  "/what-is-science/": {
+    "source": "what-is-science.html",
+    "title": "What is Science?",
+    "type": "page"
+  },
+  "/what-makes-a-good-scientific-theory/": {
+    "source": "what-makes-a-good-scientific-theory.html",
+    "title": "What makes a good scientific theory?",
+    "type": "page"
+  },
+  "/what-our-case-studies-reveal/": {
+    "source": "what-our-case-studies-reveal.html",
+    "title": "What Our Case Studies Reveal",
+    "type": "page"
+  },
+  "/what-was-the-fact/": {
+    "source": "what-was-the-fact.html",
+    "title": "What was the fact?",
+    "type": "page"
+  },
+  "/wherefrom-scientific-values-in-friederick-nietchzes-vision-of-our-predicament/": {
+    "source": "wherefrom-scientific-values-in-friederick-nietchzes-vision-of-our-predicament.html",
+    "title": "Scientific Values in the Modern World",
+    "type": "page"
+  },
+  "/who-speaks-for-science/": {
+    "source": "who-speaks-for-science.html",
+    "title": "Who Speaks for Science?",
+    "type": "page"
+  },
+  "/why-how-when-trust-science/": {
+    "source": "why-how-when-trust-science.html",
+    "title": "Why/How/When Trust Science?",
+    "type": "page"
+  },
+  "/your-course-notebook/": {
+    "source": "your-course-notebook.html",
+    "title": "Your course notebook",
+    "type": "page"
+  }
+}
