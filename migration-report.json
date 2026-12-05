@@ -1,5 +1,5 @@
 {
-  "routes": 162,
+  "routes": 163,
   "protected_routes_left_at_wordpress": [
     "/instructor-notes-falsification-and-scientific-authority/",
     "/isaac-ariail-reed-on-what-is-authority/",
@@ -8,16 +8,14 @@
     "/readings/",
     "/the-distinction-between-authority-and-power/"
   ],
-  "archived_files_linked_privately": 40,
+  "archived_files_linked_privately": 41,
   "external_course_file_links": [],
   "unmirrored_wordpress_paths": [
     "/2019-midterm-project-octopus/",
     "/a-minor-episode-in-the-science-wars/",
     "/fall-2023-final-project-description/",
-    "/introduction-to-science-and-authority/",
     "/one-bad-apple/",
     "/science-and-ideology/",
-    "/the-panic-virus-antivaccination-movements/2/",
     "/value-antimony-pluralism-and-good-will/",
     "/week-0/"
   ]

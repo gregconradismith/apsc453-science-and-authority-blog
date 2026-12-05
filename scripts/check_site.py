@@ -16,7 +16,7 @@ for f in out.rglob('*'):
     if f.suffix!='.html':continue
     s=B(f.read_text(),'lxml')
     if s.select_one('form[action*=postpass], .post-password-form, script:not([src]), #comments'):bad.append(str(f))
-    if '@@BASE@@' in f.read_text():bad.append(str(f))
+    if re.search(r'@@BASE@@|required code is|post_password|password-hint|spring-2020-roster', f.read_text(), re.I):bad.append(str(f))
     for n in s.select('[href],[src],[poster],form[action]'):
         for k in ['href','src','poster','action']:
             if not n.get(k):continue
