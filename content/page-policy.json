@@ -53,15 +53,45 @@
       "source": "questions.html",
       "title": "Questions",
       "target": "/"
+    },
+    {
+      "path": "/merchants-of-doubt-2/",
+      "source": "merchants-of-doubt-2.html",
+      "title": "Merchants of Doubt",
+      "target": "/merchants-of-doubt/"
+    },
+    {
+      "path": "/panic-virus/",
+      "source": "panic-virus.html",
+      "title": "Panic Virus",
+      "target": "/the-panic-virus/"
+    },
+    {
+      "path": "/selling-sickness-3/",
+      "source": "selling-sickness-3.html",
+      "title": "Selling Sickness",
+      "target": "/selling-sickness/"
     }
   ],
-  "reason": "Greg requested retirement of the obsolete Fall 2024 test syllabus on December 6, 2026. Old bookmarks redirect to the current syllabus; the test page is excluded from search. Greg approved consolidation of the Secondhand Smoke backup on December 6, 2026. Its preparation instructions are promoted into the main assignment list; the retired URL redirects to the main lesson and is excluded from search. On December 6, 2026 Greg requested the bibliography only on CN, with no links between courses. Its SA copy is removed without a redirect. SA Projects is renamed Gallery; both old SA Projects URLs redirect within SA to Gallery. Greg approved combining the split Antivaccination lesson and retiring four empty draft pages on December 6, 2026. The former second page redirects to the consolidated SA lesson; empty draft bookmarks lead only to the SA homepage.",
+  "reason": "Greg requested retirement of the obsolete Fall 2024 test syllabus on December 6, 2026. Old bookmarks redirect to the current syllabus; the test page is excluded from search. Greg approved consolidation of the Secondhand Smoke backup on December 6, 2026. Its preparation instructions are promoted into the main assignment list; the retired URL redirects to the main lesson and is excluded from search. On December 6, 2026 Greg requested the bibliography only on CN, with no links between courses. Its SA copy is removed without a redirect. SA Projects is renamed Gallery; both old SA Projects URLs redirect within SA to Gallery. Greg approved combining the split Antivaccination lesson and retiring four empty draft pages on December 6, 2026. The former second page redirects to the consolidated SA lesson; empty draft bookmarks lead only to the SA homepage. On December 6, 2026 Greg requested deletion of both SA Grading Scheme pages and consolidation of Merchants of Doubt at its base URL. The old film URL redirects within SA; deleted grading pages have no redirect. Greg approved retirement of the empty Panic Virus and third Selling Sickness pages on December 6, 2026. Their old addresses lead only to the existing corresponding SA lessons.",
   "removed": [
     {
       "path": "/books-on-computational-neuroscience/",
       "source": "books-on-computational-neuroscience.html",
       "title": "Books",
       "reason": "Greg requested the bibliography only on CN and no links or redirects between the courses."
+    },
+    {
+      "path": "/grading-scheme/",
+      "source": "grading-scheme.html",
+      "title": "Grading scheme",
+      "reason": "Greg requested deletion of both SA Grading Scheme pages on December 6, 2026."
+    },
+    {
+      "path": "/grading-scheme-2/",
+      "source": "grading-scheme-2.html",
+      "title": "Grading Scheme",
+      "reason": "Greg requested deletion of both SA Grading Scheme pages on December 6, 2026."
     }
   ]
 }

@@ -48,3 +48,7 @@ The computational neuroscience bibliography belongs only to CN. At Greg’s requ
 SA’s menu and landing page are named Gallery. Both legacy Projects URLs redirect to `/gallery/` within SA. The Gallery retains the existing links to project guides from past offerings.
 
 The Antivaccination lesson is consolidated at its base URL, retaining all discussion readings. The old second-page address redirects there within SA. Four empty drafts (both Scraps pages, Content, and Questions) are retired and redirect to this course’s homepage; they are excluded from search.
+
+On December 6, 2026 Greg requested deletion of both Grading Scheme pages and the syllabus sentence linking to them. The pages are removed without redirects. Merchants of Doubt is consolidated at its base URL, with its original film text, citations, and media retained; the old film address forwards there within SA.
+
+The empty Panic Virus page and third Selling Sickness page were retired with Greg’s approval on December 6, 2026. Their addresses lead to the existing corresponding SA lessons. The separate Antivaccination discussion and Selling Sickness film-resource pages remain available.

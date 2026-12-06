@@ -199,16 +199,6 @@
     "title": "Fiddler on the Roof’s Topol stars in …",
     "type": "page"
   },
-  "/grading-scheme-2/": {
-    "source": "grading-scheme-2.html",
-    "title": "Grading Scheme",
-    "type": "page"
-  },
-  "/grading-scheme/": {
-    "source": "grading-scheme.html",
-    "title": "Grading scheme",
-    "type": "page"
-  },
   "/how-to-think/": {
     "source": "how-to-think.html",
     "title": "How to Think",
@@ -244,11 +234,6 @@
     "title": "Manufactured uncertainty and product defense",
     "type": "page"
   },
-  "/merchants-of-doubt-2/": {
-    "source": "merchants-of-doubt-2.html",
-    "title": "Merchants of Doubt",
-    "type": "page"
-  },
   "/merchants-of-doubt/": {
     "source": "merchants-of-doubt.html",
     "title": "Merchants of Doubt",
@@ -277,11 +262,6 @@
   "/other-philosophers-of-science/": {
     "source": "other-philosophers-of-science.html",
     "title": "Other philosophers of science",
-    "type": "page"
-  },
-  "/panic-virus/": {
-    "source": "panic-virus.html",
-    "title": "Panic Virus",
     "type": "page"
   },
   "/perusall/": {
@@ -406,11 +386,6 @@
   },
   "/selling-sickness-2/": {
     "source": "selling-sickness-2.html",
-    "title": "Selling Sickness",
-    "type": "page"
-  },
-  "/selling-sickness-3/": {
-    "source": "selling-sickness-3.html",
     "title": "Selling Sickness",
     "type": "page"
   },
