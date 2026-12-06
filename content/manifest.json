@@ -59,11 +59,6 @@
     "title": "Books",
     "type": "page"
   },
-  "/books-on-computational-neuroscience/": {
-    "source": "books-on-computational-neuroscience.html",
-    "title": "Books",
-    "type": "page"
-  },
   "/cartesian-sequestration-and-other-ways-of-knowing-thinking-inside-and-outside-the-workshop/": {
     "source": "cartesian-sequestration-and-other-ways-of-knowing-thinking-inside-and-outside-the-workshop.html",
     "title": "The Humanities and the Plague",
@@ -92,11 +87,6 @@
   "/comment-on-we-the-people-using-perusall/": {
     "source": "comment-on-we-the-people-using-perusall.html",
     "title": "Comment on `We the People’ using Perusall",
-    "type": "page"
-  },
-  "/content/": {
-    "source": "content.html",
-    "title": "Content",
     "type": "page"
   },
   "/contested-paradigms/": {
@@ -314,24 +304,14 @@
     "title": "Professional Authority",
     "type": "page"
   },
-  "/projects-3/": {
-    "source": "projects-3.html",
-    "title": "Projects",
-    "type": "page"
-  },
-  "/projects/": {
-    "source": "projects.html",
-    "title": "Projects",
+  "/gallery/": {
+    "source": "gallery.html",
+    "title": "Gallery",
     "type": "page"
   },
   "/propaganda-the-science-of-manipulation/": {
     "source": "propaganda-the-science-of-manipulation.html",
     "title": "Propaganda: The Science of Manipulation",
-    "type": "page"
-  },
-  "/questions/": {
-    "source": "questions.html",
-    "title": "Questions",
     "type": "page"
   },
   "/racial-and-gendered-science-part-2/": {
@@ -419,16 +399,6 @@
     "title": "Scientism",
     "type": "page"
   },
-  "/scraps-2/": {
-    "source": "scraps-2.html",
-    "title": "Scraps",
-    "type": "page"
-  },
-  "/scraps/": {
-    "source": "scraps.html",
-    "title": "Scraps",
-    "type": "page"
-  },
   "/secularization-and-decllining-religious-authority/": {
     "source": "secularization-and-decllining-religious-authority.html",
     "title": "Secularization and Decllining religious authority",
@@ -481,7 +451,7 @@
   },
   "/that-old-lie-the-the-majority-is-always-right/": {
     "source": "that-old-lie-the-the-majority-is-always-right.html",
-    "title": "That old lie the the majority is always right",
+    "title": "That old lie the majority is always right",
     "type": "page"
   },
   "/the-appearance-of-science/": {
@@ -526,11 +496,6 @@
   },
   "/the-panic-virus-antivaccination-movements/": {
     "source": "the-panic-virus-antivaccination-movements.html",
-    "title": "Antivaccination movements",
-    "type": "page"
-  },
-  "/the-panic-virus-antivaccination-movements/2/": {
-    "source": "the-panic-virus-antivaccination-movements--2.html",
     "title": "Antivaccination movements",
     "type": "page"
   },

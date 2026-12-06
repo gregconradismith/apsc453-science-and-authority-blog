@@ -17,6 +17,13 @@ for stale in out.rglob('*.html'):stale.unlink()
 manifest=json.loads((root/'content/manifest.json').read_text())
 calendar_policy=json.loads((root/'content/calendar-policy.json').read_text())
 page_policy=json.loads((root/'content/page-policy.json').read_text())
+
+# An explicitly removed page must not survive as an empty directory listing in
+# local previews after an incremental build. Unexpected remaining files fail.
+for entry in page_policy.get('removed',[]):
+    removed=out/entry['path'].strip('/')
+    if removed.exists():removed.rmdir()
+
 post_policy=json.loads((root/'content/post-policy.json').read_text())
 legacy_aliases=json.loads((root/'content/legacy-link-aliases.json').read_text())
 shutil.copytree(root/'theme',out,dirs_exist_ok=True)

@@ -14,18 +14,27 @@ post_policy=json.loads((root/'content/post-policy.json').read_text())
 retired_calendar_routes={entry['path'] for entry in calendar_policy['retired']}
 retired_page_targets={entry['path']:entry['target'] for entry in page_policy['retired']}
 retired_redirect_routes=retired_calendar_routes|set(retired_page_targets)
+removed_pages=page_policy.get('removed',[])
+removed_page_routes={entry['path'] for entry in removed_pages}
 connections=json.loads((root/'content/connections/index.json').read_text())
 assert all(route in manifest for route in ['/', '/syllabus/', '/spring-2026-calendar/', '/readings/'])
 assert (out/'search-index.json').exists()
 assert {route for route,entry in manifest.items() if entry['type']=='post'}=={post_policy['active']['path']}, 'Publish only the course-availability announcement'
 # The original inventory stays intact; every exception must name a retired page.
 assert len(retired_page_targets)==len(page_policy['retired']), 'Duplicate retired page'
-assert all(route in manifest and manifest[route]['type']=='page' and manifest[route]['source']==source for route,source in post_policy['preserved_pages'].items() if route not in retired_page_targets), 'Keep every non-retired course page'
+assert all(route in manifest and manifest[route]['type']=='page' and manifest[route]['source']==source for route,source in post_policy['preserved_pages'].items() if route not in set(retired_page_targets)|removed_page_routes), 'Keep every non-retired course page'
 for entry in page_policy['retired']:
     assert post_policy['preserved_pages'].get(entry['path'])==entry['source'], 'Unknown retired page'
     assert entry['path'] not in manifest, 'Retired page remains published'
     assert entry['target'] in manifest and manifest[entry['target']]['type']=='page', 'Redirect target must be a current page'
     assert not (root/'content'/entry['source']).exists(), 'Retired source remains'
+# Removed pages deliberately have no redirect, copy, or search entry.
+assert len(removed_page_routes)==len(removed_pages)
+for entry in removed_pages:
+    assert post_policy['preserved_pages'].get(entry['path'])==entry['source']
+    assert entry['path'] not in manifest
+    assert not (root/'content'/entry['source']).exists()
+    assert not (out/entry['path'].strip('/')/'index.html').exists()
 for entry in post_policy['retired_posts']+post_policy['retired_archives']:
     assert entry['path'] not in manifest
     assert not (root/'content'/entry['source']).exists(), 'Retired source remains'
@@ -35,7 +44,7 @@ search_routes=[entry['route'] for entry in search]
 assert len(search_routes)==len(set(search_routes)), 'Duplicate routes in search'
 assert 'connections/' in search_routes, 'Connections is missing from search'
 assert {route for route,entry in manifest.items() if 'calendar' in entry['title'].lower()}=={calendar_policy['current']}, 'Publish only the latest calendar'
-assert not any(route.lstrip('/') in search_routes for route in retired_redirect_routes), 'Retired pages must not appear in search'
+assert not any(route.lstrip('/') in search_routes for route in retired_redirect_routes|removed_page_routes), 'Retired pages must not appear in search'
 bad=[]
 for f in out.rglob('*'):
     if not f.is_file():continue
@@ -59,12 +68,23 @@ for f in out.rglob('*'):
         assert s.select_one('meta[name=robots][content=noindex]') and not s.select('article,table')
         assert s.select_one('link[rel=canonical]')['href']==canonical
         assert s.select_one('a[href]')['href']==expected
+    if route not in retired_redirect_routes:
+        gallery=s.select('#menu-item-3121 > a')
+        assert len(gallery)==1 and gallery[0].get_text(strip=True)=='Gallery'
+        assert gallery[0]['href'].endswith('gallery/'), 'Gallery navigation must use the current SA page'
     if route not in retired_redirect_routes and len(menu_links)!=1:
         bad.append(f'{f.relative_to(out)} must have one Resources > Connections link')
     for article in s.select('article.type-post'):
         assert article.get('id')=='post-'+str(post_policy['active']['ID']), f'Historical post content remains on {f}'
     for link in s.select('a[href]'):
         url=urlsplit(link['href'])
+        course_path=url.path.rstrip('/')+'/'
+        if (url.hostname=='apsc450computationalneuroscience.wordpress.com'
+            or (url.hostname=='gregconradismith.github.io' and course_path.startswith('/computational-neuroscience-blog/'))
+            or (url.hostname=='github.com' and course_path.startswith(('/gregconradismith/computational-neuroscience-blog/','/gregconradismith/computational-neuroscience-blog-private/')))):
+            bad.append(f'{f.relative_to(out)} links into the separate CN course')
+        if any(course_path.endswith(route) for route in removed_page_routes):
+            bad.append(f'{f.relative_to(out)} links to a removed page')
         if 'roster' in url.path.lower():
             bad.append(f'{f.relative_to(out)} links to a roster')
         if link['href'] in legacy_aliases:

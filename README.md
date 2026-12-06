@@ -37,8 +37,14 @@ Only the [Spring 2026 calendar](https://gregconradismith.github.io/science-and-a
 
 Only the current course-availability announcement is published: last taught Spring 2026, with no next offering before Spring 2028 at the earliest. `content/post-policy.json` records retired posts and archives and preserves the course-page inventory. The announcement index and sidebar listings are built from the active post. Historical post and archive sources remain recoverable in Git history.
 
-## Retired draft pages
+## Retired pages
 
 At Greg’s request on December 6, 2026, the obsolete Fall 2024 “Syllabus Test” page was removed from the content and search inventories. Its old URL redirects to the current syllabus. [The page retirement policy](content/page-policy.json) records this exception to the original course-page inventory; the old source is recoverable in Git history.
 
 The Secondhand Smoke backup was consolidated on December 6, 2026. Its additional preparation instructions now appear in the main lesson’s assignment list; the old backup URL redirects there and is excluded from search. All readings, quotations and media are retained.
+
+The computational neuroscience bibliography belongs only to CN. At Greg’s request on December 6, 2026, its duplicate SA source, search entry, and Resources link are removed without any redirect. Other links into the CN website and private reading index are also removed; SA reading guidance uses its own Readings page. The page retirement policy records removals separately from redirects.
+
+SA’s menu and landing page are named Gallery. Both legacy Projects URLs redirect to `/gallery/` within SA. The Gallery retains the existing links to project guides from past offerings.
+
+The Antivaccination lesson is consolidated at its base URL, retaining all discussion readings. The old second-page address redirects there within SA. Four empty drafts (both Scraps pages, Content, and Questions) are retired and redirect to this course’s homepage; they are excluded from search.

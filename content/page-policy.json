@@ -11,7 +11,57 @@
       "source": "defending-secondhand-smoke-backup.html",
       "title": "Defending Secondhand Smoke (Backup)",
       "target": "/defending-secondhand-smoke/"
+    },
+    {
+      "path": "/projects-3/",
+      "source": "projects-3.html",
+      "title": "Projects",
+      "target": "/gallery/"
+    },
+    {
+      "path": "/projects/",
+      "source": "projects.html",
+      "title": "Projects",
+      "target": "/gallery/"
+    },
+    {
+      "path": "/the-panic-virus-antivaccination-movements/2/",
+      "source": "the-panic-virus-antivaccination-movements--2.html",
+      "title": "Antivaccination movements",
+      "target": "/the-panic-virus-antivaccination-movements/"
+    },
+    {
+      "path": "/scraps/",
+      "source": "scraps.html",
+      "title": "Scraps",
+      "target": "/"
+    },
+    {
+      "path": "/scraps-2/",
+      "source": "scraps-2.html",
+      "title": "Scraps",
+      "target": "/"
+    },
+    {
+      "path": "/content/",
+      "source": "content.html",
+      "title": "Content",
+      "target": "/"
+    },
+    {
+      "path": "/questions/",
+      "source": "questions.html",
+      "title": "Questions",
+      "target": "/"
     }
   ],
-  "reason": "Greg requested retirement of the obsolete Fall 2024 test syllabus on December 6, 2026. Old bookmarks redirect to the current syllabus; the test page is excluded from search. Greg approved consolidation of the Secondhand Smoke backup on December 6, 2026. Its preparation instructions are promoted into the main assignment list; the retired URL redirects to the main lesson and is excluded from search."
+  "reason": "Greg requested retirement of the obsolete Fall 2024 test syllabus on December 6, 2026. Old bookmarks redirect to the current syllabus; the test page is excluded from search. Greg approved consolidation of the Secondhand Smoke backup on December 6, 2026. Its preparation instructions are promoted into the main assignment list; the retired URL redirects to the main lesson and is excluded from search. On December 6, 2026 Greg requested the bibliography only on CN, with no links between courses. Its SA copy is removed without a redirect. SA Projects is renamed Gallery; both old SA Projects URLs redirect within SA to Gallery. Greg approved combining the split Antivaccination lesson and retiring four empty draft pages on December 6, 2026. The former second page redirects to the consolidated SA lesson; empty draft bookmarks lead only to the SA homepage.",
+  "removed": [
+    {
+      "path": "/books-on-computational-neuroscience/",
+      "source": "books-on-computational-neuroscience.html",
+      "title": "Books",
+      "reason": "Greg requested the bibliography only on CN and no links or redirects between the courses."
+    }
+  ]
 }
