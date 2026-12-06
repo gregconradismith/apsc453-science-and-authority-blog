@@ -76,6 +76,9 @@ def render(route,text):
         link=soup.new_tag('a',href='@@BASE@@'+post_policy['active']['path'].lstrip('/'))
         link.string=post_policy['active']['title'];li.append(link);ul.append(li);widget.append(ul)
     add_connections_navigation(route,soup)
+    # Keep reviewed responsive overrides separate from the imported theme assets.
+    style=soup.new_tag('link',rel='stylesheet',href='@@BASE@@assets/site.css')
+    soup.head.append(style)
     layers=route.strip('/').count('/')+1 if route.strip('/') else 0
     dest=out/route.strip('/')/'index.html'
     dest.parent.mkdir(parents=True,exist_ok=True)
