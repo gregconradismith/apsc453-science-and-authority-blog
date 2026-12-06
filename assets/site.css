@@ -1,0 +1,13 @@
+/* Let long links wrap within the content column on phones. */
+@media screen and (max-width: 760px) {
+  .entry-content a { overflow-wrap: anywhere; }
+}
+
+/* Keep quotations readable on their original light-gray panels. */
+.entry-content blockquote,
+.entry-content blockquote p { color: #444; }
+
+/* Darker green keeps reading links clear on white and quotation panels. */
+.entry-content a { color: #08735f; }
+.entry-content a:hover,
+.entry-content a:focus { color: #054f42; }
