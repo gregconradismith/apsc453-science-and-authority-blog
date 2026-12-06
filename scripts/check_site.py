@@ -9,13 +9,23 @@ out=root/'dist'
 manifest=json.loads((root/'content/manifest.json').read_text())
 legacy_aliases=json.loads((root/'content/legacy-link-aliases.json').read_text())
 calendar_policy=json.loads((root/'content/calendar-policy.json').read_text())
+page_policy=json.loads((root/'content/page-policy.json').read_text())
 post_policy=json.loads((root/'content/post-policy.json').read_text())
 retired_calendar_routes={entry['path'] for entry in calendar_policy['retired']}
+retired_page_targets={entry['path']:entry['target'] for entry in page_policy['retired']}
+retired_redirect_routes=retired_calendar_routes|set(retired_page_targets)
 connections=json.loads((root/'content/connections/index.json').read_text())
 assert all(route in manifest for route in ['/', '/syllabus/', '/spring-2026-calendar/', '/readings/'])
 assert (out/'search-index.json').exists()
 assert {route for route,entry in manifest.items() if entry['type']=='post'}=={post_policy['active']['path']}, 'Publish only the course-availability announcement'
-assert all(route in manifest and manifest[route]['type']=='page' and manifest[route]['source']==source for route,source in post_policy['preserved_pages'].items()), 'Keep every existing course page'
+# The original inventory stays intact; every exception must name a retired page.
+assert len(retired_page_targets)==len(page_policy['retired']), 'Duplicate retired page'
+assert all(route in manifest and manifest[route]['type']=='page' and manifest[route]['source']==source for route,source in post_policy['preserved_pages'].items() if route not in retired_page_targets), 'Keep every non-retired course page'
+for entry in page_policy['retired']:
+    assert post_policy['preserved_pages'].get(entry['path'])==entry['source'], 'Unknown retired page'
+    assert entry['path'] not in manifest, 'Retired page remains published'
+    assert entry['target'] in manifest and manifest[entry['target']]['type']=='page', 'Redirect target must be a current page'
+    assert not (root/'content'/entry['source']).exists(), 'Retired source remains'
 for entry in post_policy['retired_posts']+post_policy['retired_archives']:
     assert entry['path'] not in manifest
     assert not (root/'content'/entry['source']).exists(), 'Retired source remains'
@@ -25,7 +35,7 @@ search_routes=[entry['route'] for entry in search]
 assert len(search_routes)==len(set(search_routes)), 'Duplicate routes in search'
 assert 'connections/' in search_routes, 'Connections is missing from search'
 assert {route for route,entry in manifest.items() if 'calendar' in entry['title'].lower()}=={calendar_policy['current']}, 'Publish only the latest calendar'
-assert not any(route.lstrip('/') in search_routes for route in retired_calendar_routes), 'Retired calendars must not appear in search'
+assert not any(route.lstrip('/') in search_routes for route in retired_redirect_routes), 'Retired pages must not appear in search'
 bad=[]
 for f in out.rglob('*'):
     if not f.is_file():continue
@@ -40,7 +50,16 @@ for f in out.rglob('*'):
         assert refresh and refresh.get('content')=='0; url='+expected, f'Incorrect redirect: {route}'
         assert s.select_one('meta[name=robots][content=noindex]') and not s.select('table')
         assert s.select_one('a[href]')['href']==expected
-    if route not in retired_calendar_routes and len(menu_links)!=1:
+    if route in retired_page_targets:
+        layers=route.strip('/').count('/')+1 if route.strip('/') else 0
+        expected='../'*layers+retired_page_targets[route].lstrip('/')
+        canonical='https://gregconradismith.github.io/science-and-authority-blog'+retired_page_targets[route]
+        refresh=s.select_one('meta[http-equiv=refresh]')
+        assert refresh and refresh.get('content')=='0; url='+expected, f'Incorrect retired page redirect: {route}'
+        assert s.select_one('meta[name=robots][content=noindex]') and not s.select('article,table')
+        assert s.select_one('link[rel=canonical]')['href']==canonical
+        assert s.select_one('a[href]')['href']==expected
+    if route not in retired_redirect_routes and len(menu_links)!=1:
         bad.append(f'{f.relative_to(out)} must have one Resources > Connections link')
     for article in s.select('article.type-post'):
         assert article.get('id')=='post-'+str(post_policy['active']['ID']), f'Historical post content remains on {f}'

@@ -36,3 +36,7 @@ Only the [Spring 2026 calendar](https://gregconradismith.github.io/science-and-a
 ## Announcements
 
 Only the current course-availability announcement is published: last taught Spring 2026, with no next offering before Spring 2028 at the earliest. `content/post-policy.json` records retired posts and archives and preserves the course-page inventory. The announcement index and sidebar listings are built from the active post. Historical post and archive sources remain recoverable in Git history.
+
+## Retired draft pages
+
+At Greg’s request on December 6, 2026, the obsolete Fall 2024 “Syllabus Test” page was removed from the content and search inventories. Its old URL redirects to the current syllabus. [The page retirement policy](content/page-policy.json) records this exception to the original course-page inventory; the old source is recoverable in Git history.

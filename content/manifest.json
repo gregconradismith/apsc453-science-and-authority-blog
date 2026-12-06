@@ -474,11 +474,6 @@
     "title": "Surveillance Capitalism",
     "type": "page"
   },
-  "/syllabus-test/": {
-    "source": "syllabus-test.html",
-    "title": "Syllabus Test",
-    "type": "page"
-  },
   "/syllabus/": {
     "source": "syllabus.html",
     "title": "Syllabus",

@@ -1,0 +1,11 @@
+{
+  "retired": [
+    {
+      "path": "/syllabus-test/",
+      "source": "syllabus-test.html",
+      "title": "Syllabus Test",
+      "target": "/syllabus/"
+    }
+  ],
+  "reason": "Greg requested retirement of the obsolete Fall 2024 test syllabus on December 6, 2026. Old bookmarks redirect to the current syllabus; the test page is excluded from search."
+}

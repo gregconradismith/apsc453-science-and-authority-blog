@@ -2,6 +2,7 @@
 """Build portable static pages from the editable WordPress-theme HTML snapshots."""
 from pathlib import Path
 import argparse,json,re,shutil
+from html import escape
 from bs4 import BeautifulSoup as B
 from connections import render_connections
 
@@ -15,6 +16,7 @@ out.mkdir(parents=True,exist_ok=True)
 for stale in out.rglob('*.html'):stale.unlink()
 manifest=json.loads((root/'content/manifest.json').read_text())
 calendar_policy=json.loads((root/'content/calendar-policy.json').read_text())
+page_policy=json.loads((root/'content/page-policy.json').read_text())
 post_policy=json.loads((root/'content/post-policy.json').read_text())
 legacy_aliases=json.loads((root/'content/legacy-link-aliases.json').read_text())
 shutil.copytree(root/'theme',out,dirs_exist_ok=True)
@@ -114,5 +116,18 @@ for entry in calendar_policy['retired']:
     redirect='<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url='+target+'"><link rel="canonical" href="'+canonical+'"><title>Current course calendar</title></head><body><p>Only the current calendar is maintained. <a href="'+target+'">Open the Spring 2026 calendar</a>.</p></body></html>'
     dest=out/route.strip('/')/'index.html'
     dest.parent.mkdir(parents=True,exist_ok=True);dest.write_text(redirect)
+# Explicitly retired draft pages keep bookmarks working without entering search.
+for entry in page_policy['retired']:
+    route=entry['path']
+    layers=route.strip('/').count('/')+1 if route.strip('/') else 0
+    target='../'*layers+entry['target'].lstrip('/')
+    canonical='https://gregconradismith.github.io/science-and-authority-blog'+entry['target']
+    title=manifest[entry['target']]['title']
+    redirect=('<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">'
+              '<meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url='+escape(target,quote=True)+'">'
+              '<link rel="canonical" href="'+escape(canonical,quote=True)+'"><title>'+escape(title)+'</title></head>'
+              '<body><p>This page has moved. <a href="'+escape(target,quote=True)+'">Open the current '+escape(title.lower())+'</a>.</p></body></html>')
+    dest=out/route.strip('/')/'index.html'
+    dest.parent.mkdir(parents=True,exist_ok=True);dest.write_text(redirect)
 (out/'.nojekyll').write_text('')
-print(f'Built {len(pages)+1} content routes and {len(calendar_policy["retired"])} calendar redirects, {len(index)} searchable pages and posts.')
+print(f'Built {len(pages)+1} content routes and {len(calendar_policy["retired"])} calendar redirects and {len(page_policy["retired"])} retired page redirects, {len(index)} searchable pages and posts.')
