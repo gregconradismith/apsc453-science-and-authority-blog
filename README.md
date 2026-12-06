@@ -40,3 +40,5 @@ Only the current course-availability announcement is published: last taught Spri
 ## Retired draft pages
 
 At Greg’s request on December 6, 2026, the obsolete Fall 2024 “Syllabus Test” page was removed from the content and search inventories. Its old URL redirects to the current syllabus. [The page retirement policy](content/page-policy.json) records this exception to the original course-page inventory; the old source is recoverable in Git history.
+
+The Secondhand Smoke backup was consolidated on December 6, 2026. Its additional preparation instructions now appear in the main lesson’s assignment list; the old backup URL redirects there and is excluded from search. All readings, quotations and media are retained.

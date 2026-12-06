@@ -5,7 +5,13 @@
       "source": "syllabus-test.html",
       "title": "Syllabus Test",
       "target": "/syllabus/"
+    },
+    {
+      "path": "/defending-secondhand-smoke-backup/",
+      "source": "defending-secondhand-smoke-backup.html",
+      "title": "Defending Secondhand Smoke (Backup)",
+      "target": "/defending-secondhand-smoke/"
     }
   ],
-  "reason": "Greg requested retirement of the obsolete Fall 2024 test syllabus on December 6, 2026. Old bookmarks redirect to the current syllabus; the test page is excluded from search."
+  "reason": "Greg requested retirement of the obsolete Fall 2024 test syllabus on December 6, 2026. Old bookmarks redirect to the current syllabus; the test page is excluded from search. Greg approved consolidation of the Secondhand Smoke backup on December 6, 2026. Its preparation instructions are promoted into the main assignment list; the retired URL redirects to the main lesson and is excluded from search."
 }
