@@ -22,5 +22,17 @@
     "published": "1963-09-12",
     "source_title": "Is the Scientific Paper a Fraud?",
     "source_url": "https://classes.matthewjbrown.net/teaching-files/hps/medawar.pdf"
+  },
+  {
+    "slug": "four-discussions-about-scientific-authority",
+    "title": "Four discussions about scientific authority",
+    "date": "2026-12-08",
+    "source": "four-discussions-about-scientific-authority.html",
+    "summary": "Short activities for Bacon, Galileo, Kafka, and Weber examine who may decide, interpret, and justify a claim to authority.",
+    "author": "Science & Authority",
+    "publication": "Original course teaching materials",
+    "published": "2026-12-08",
+    "source_title": "First four teaching companions: decisions for Greg (GitHub access required)",
+    "source_url": "https://github.com/gregconradismith/apsc453-science-and-authority-private/blob/main/docs/instructor-notes/reviews/2026-12-08-first-four.md"
   }
 ]
