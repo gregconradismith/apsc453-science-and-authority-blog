@@ -1,29 +1,20 @@
 # APSC 453 Science & Authority
 
-[Open the public course site](https://gregconradismith.github.io/science-and-authority-blog/).
+[Open the public course site](https://gregconradismith.github.io/apsc453-science-and-authority-blog/).
 
 This static GitHub Pages site reproduces the current [WordPress course blog](https://scienceauthority.wordpress.com/) using the original Hemingway Rewritten theme, header artwork, typography, navigation, page layouts and public content. Local search works without a WordPress account. WordPress commenting, subscriptions and authenticated pages remain on WordPress. Some videos and audio still rely on their original hosts.
 
-The public [readings bibliography](https://gregconradismith.github.io/science-and-authority-blog/readings/) lists citations with DOI links where available and PDF links directly to the [private companion](https://github.com/gregconradismith/science-and-authority-blog-private). PDFs and audio require existing GitHub access to that repository. Neither source nor published history includes WordPress exports, passwords, roster pages or reading files. The earlier repos remain archived.
+The public [readings bibliography](https://gregconradismith.github.io/apsc453-science-and-authority-blog/readings/) lists citations with DOI links where available and PDF links directly to the [private companion](https://github.com/gregconradismith/apsc453-science-and-authority-private). PDFs and audio require existing GitHub access to that repository. Neither source nor published history includes WordPress exports, passwords, roster pages or reading files. The earlier repos remain archived.
 
-## Edit and build
+## Edit and deploy
 
-Edit the HTML source in `content/` and theme assets in `theme/`. The route and title inventory is `content/manifest.json`. The build uses relative links for both local previews and GitHub Pages.
+Edit the HTML source in `content/`, theme assets in `theme/`, and route/title inventory in `content/manifest.json`. The build uses relative links for local previews and GitHub Pages. The GitHub Actions workflow builds the site and runs `scripts/check_site.py` on every pull request and push to `main`; pushes to `main` deploy the checked artifact to GitHub Pages. The artifact includes `.nojekyll`.
 
-```sh
-python3 -m venv .venv
-. .venv/bin/activate
-pip install -r requirements.txt
-python3 scripts/build.py
-python3 scripts/check_site.py
-python3 -m http.server 8765 --directory dist
-```
-
-GitHub Pages serves the generated `gh-pages` branch. See [publishing instructions](PUBLISHING.md) and [migration notes](migration-report.json).
+See [publishing instructions](PUBLISHING.md) and [migration notes](migration-report.json).
 
 ## Connections
 
-[Resources → Connections](https://gregconradismith.github.io/science-and-authority-blog/connections/) collects new readings and other material, with a separate note explaining each item's argument and where it fits in the course. Add notes in `content/connections/` and register their metadata in `content/connections/index.json`; the builder updates the index, navigation, and search. See [CONNECTIONS.md](CONNECTIONS.md).
+[Resources → Connections](https://gregconradismith.github.io/apsc453-science-and-authority-blog/connections/) collects new readings and other material, with a separate note explaining each item's argument and where it fits in the course. Add notes in `content/connections/` and register their metadata in `content/connections/index.json`; the builder updates the index, navigation, and search. See [CONNECTIONS.md](CONNECTIONS.md).
 
 ## Reviewed legacy links
 
@@ -31,7 +22,7 @@ GitHub Pages serves the generated `gh-pages` branch. See [publishing instruction
 
 ## Calendar
 
-Only the [Spring 2026 calendar](https://gregconradismith.github.io/science-and-authority-blog/spring-2026-calendar/) is published. At Greg’s request on December 5, 2026, the Fall 2023, Fall 2024, and Fall 2025 calendars were removed from the content and search inventories. `content/calendar-policy.json` records unindexed redirects from those old bookmarks to the latest calendar. Older sources remain recoverable in Git history.
+Only the [Spring 2026 calendar](https://gregconradismith.github.io/apsc453-science-and-authority-blog/spring-2026-calendar/) is published. At Greg’s request on December 5, 2026, the Fall 2023, Fall 2024, and Fall 2025 calendars were removed from the content and search inventories. `content/calendar-policy.json` records unindexed redirects from those old bookmarks to the latest calendar. Older sources remain recoverable in Git history.
 
 ## Announcements
 

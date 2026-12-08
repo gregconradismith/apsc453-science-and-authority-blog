@@ -62,7 +62,7 @@ for f in out.rglob('*'):
     if route in retired_page_targets:
         layers=route.strip('/').count('/')+1 if route.strip('/') else 0
         expected='../'*layers+retired_page_targets[route].lstrip('/')
-        canonical='https://gregconradismith.github.io/science-and-authority-blog'+retired_page_targets[route]
+        canonical='https://gregconradismith.github.io/apsc453-science-and-authority-blog'+retired_page_targets[route]
         refresh=s.select_one('meta[http-equiv=refresh]')
         assert refresh and refresh.get('content')=='0; url='+expected, f'Incorrect retired page redirect: {route}'
         assert s.select_one('meta[name=robots][content=noindex]') and not s.select('article,table')
@@ -107,7 +107,7 @@ for f in out.rglob('*'):
 assert not bad, '\n'.join(bad[:50])
 readings=B((out/'readings/index.html').read_text(),'lxml')
 pdf_links=[a['href'] for a in readings.select('.reading-citations a') if a.get_text()=='[PDF]']
-private_prefix='https://github.com/gregconradismith/science-and-authority-blog-private/blob/main/docs/'
+private_prefix='https://github.com/gregconradismith/apsc453-science-and-authority-private/blob/main/docs/'
 assert len(pdf_links)>=60, 'Readings bibliography is missing private PDF links'
 assert all(url.startswith(private_prefix) and url.endswith('.pdf') for url in pdf_links), 'Every reading PDF must stay in the private companion'
 assert readings.select_one('a[href$="readings/"][aria-current="page"]'), 'Readings menu must identify the current page'

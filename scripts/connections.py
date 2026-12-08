@@ -10,7 +10,7 @@ from urllib.parse import urlsplit
 from bs4 import BeautifulSoup
 
 
-SITE_URL = "https://gregconradismith.github.io/science-and-authority-blog"
+SITE_URL = "https://gregconradismith.github.io/apsc453-science-and-authority-blog"
 SITE_TITLE = "APSC 453 Science & Authority"
 INDEX_ROUTE = "/connections/"
 FIELDS = (

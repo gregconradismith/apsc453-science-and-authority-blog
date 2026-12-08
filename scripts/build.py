@@ -122,7 +122,7 @@ for entry in calendar_policy['retired']:
     route=entry['path']
     layers=route.strip('/').count('/')+1
     target='../'*layers+calendar_policy['current'].lstrip('/')
-    canonical='https://gregconradismith.github.io/science-and-authority-blog'+calendar_policy['current']
+    canonical='https://gregconradismith.github.io/apsc453-science-and-authority-blog'+calendar_policy['current']
     redirect='<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url='+target+'"><link rel="canonical" href="'+canonical+'"><title>Current course calendar</title></head><body><p>Only the current calendar is maintained. <a href="'+target+'">Open the Spring 2026 calendar</a>.</p></body></html>'
     dest=out/route.strip('/')/'index.html'
     dest.parent.mkdir(parents=True,exist_ok=True);dest.write_text(redirect)
@@ -131,7 +131,7 @@ for entry in page_policy['retired']:
     route=entry['path']
     layers=route.strip('/').count('/')+1 if route.strip('/') else 0
     target='../'*layers+entry['target'].lstrip('/')
-    canonical='https://gregconradismith.github.io/science-and-authority-blog'+entry['target']
+    canonical='https://gregconradismith.github.io/apsc453-science-and-authority-blog'+entry['target']
     title=manifest[entry['target']]['title']
     redirect=('<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">'
               '<meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url='+escape(target,quote=True)+'">'
