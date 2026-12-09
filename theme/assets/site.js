@@ -9,7 +9,13 @@ if (toggle) {
       const panel = document.getElementById('header-search');
       const open = panel.classList.contains('toggled');
       toggle.setAttribute('aria-expanded', String(open));
-      if (open) panel.querySelector('input[type=search]')?.focus();
+      if (open) {
+        // The theme closes navigation when opening search.
+        const navigation = document.getElementById('site-navigation');
+        navigation?.querySelector('.menu-toggle')?.setAttribute('aria-expanded', 'false');
+        navigation?.querySelector('#primary-menu')?.setAttribute('aria-expanded', 'false');
+        panel.querySelector('input[type=search]')?.focus();
+      }
     });
   });
   toggle.addEventListener('keydown', e => {
