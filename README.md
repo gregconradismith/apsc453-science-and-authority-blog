@@ -6,6 +6,16 @@ This GitHub Pages course site carries forward the public content and original He
 
 The public [readings bibliography](https://gregconradismith.github.io/apsc453-science-and-authority-blog/readings/) lists citations with DOI links where available and PDF links directly to the [private companion](https://github.com/gregconradismith/apsc453-science-and-authority-private). PDFs and audio require existing GitHub access to that repository. Neither source nor published history includes WordPress exports, passwords, roster pages or reading files. The earlier repos remain archived.
 
+## Repository roles
+
+| Repository | Role |
+| --- | --- |
+| [Public blog](https://github.com/gregconradismith/apsc453-science-and-authority-blog) | Course website and source |
+| [Private course resources](https://github.com/gregconradismith/apsc453-science-and-authority-private) | Protected readings, shared historical handouts, and audio |
+| [Private instructor materials](https://github.com/gregconradismith/apsc453-science-and-authority-instructor) | Instructor Notes, activities, reviews, and handoff files |
+
+Instructor Notes links lead to the instructor repository and require its existing GitHub authorization. The reading bibliography continues to link to the separate course-resource repository.
+
 ## Edit and deploy
 
 Edit the HTML source in `content/`, theme assets in `theme/`, and route/title inventory in `content/manifest.json`. The build uses relative links for local previews and GitHub Pages. The GitHub Actions workflow builds the site and runs `scripts/check_site.py` on every pull request and push to `main`; pushes to `main` deploy the checked artifact to GitHub Pages. The artifact includes `.nojekyll`.
