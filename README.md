@@ -2,7 +2,7 @@
 
 [Open the public course site](https://gregconradismith.github.io/apsc453-science-and-authority-blog/).
 
-This static GitHub Pages site reproduces the current [WordPress course blog](https://scienceauthority.wordpress.com/) using the original Hemingway Rewritten theme, header artwork, typography, navigation, page layouts and public content. Local search works without a WordPress account. WordPress commenting, subscriptions and authenticated pages remain on WordPress. Some videos and audio still rely on their original hosts.
+This GitHub Pages course site carries forward the public content and original Hemingway Rewritten theme, header artwork, typography, navigation, and page layouts from the former [WordPress course blog](https://scienceauthority.wordpress.com/). WordPress now displays a moved-site notice with links here. Local search works without a WordPress account. Protected course readings and audio are linked through the private companion; some media still rely on their original hosts.
 
 The public [readings bibliography](https://gregconradismith.github.io/apsc453-science-and-authority-blog/readings/) lists citations with DOI links where available and PDF links directly to the [private companion](https://github.com/gregconradismith/apsc453-science-and-authority-private). PDFs and audio require existing GitHub access to that repository. Neither source nor published history includes WordPress exports, passwords, roster pages or reading files. The earlier repos remain archived.
 
@@ -18,7 +18,7 @@ See [publishing instructions](PUBLISHING.md) and [migration notes](migration-rep
 
 ## Reviewed legacy links
 
-`content/legacy-link-aliases.json` records verified replacements applied during the build. Archived source URLs remain intact. Protected WordPress gates and external citations are retained for separate editorial review. The published footer links to the current academic website; obsolete WordPress subscription promotions are not used.
+`content/legacy-link-aliases.json` records verified replacements applied during the build. Historical sources remain recoverable in Git history and the private archive. Protected reading and media links use the private companion with existing GitHub access; external citations retain their source destinations. The published footer links to the current academic website; obsolete WordPress subscription promotions are not used.
 
 ## Calendar
 
